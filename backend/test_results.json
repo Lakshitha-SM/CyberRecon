@@ -1,0 +1,162 @@
+{
+  "results": {
+    "subdomains": [
+      "www.example.com"
+    ],
+    "openPorts": [
+      {
+        "port": 80,
+        "service": "HTTP",
+        "status": "OPEN"
+      },
+      {
+        "port": 443,
+        "service": "HTTPS",
+        "status": "OPEN"
+      },
+      {
+        "port": 8080,
+        "service": "HTTP-Alt",
+        "status": "OPEN"
+      }
+    ],
+    "whoisData": {
+      "domain": "example.com",
+      "registrar": "Cloudflare, Inc.",
+      "expiry": "2025-12-31",
+      "status": "clientTransferProhibited",
+      "raw": "Cached or protected registry data for example.com"
+    },
+    "dnsRecords": {
+      "A": [
+        "104.18.26.120",
+        "104.18.27.120"
+      ],
+      "AAAA": [
+        "2606:4700::6812:1a78",
+        "2606:4700::6812:1b78"
+      ],
+      "CNAME": [],
+      "MX": [
+        {
+          "exchange": "",
+          "priority": 0
+        }
+      ],
+      "TXT": [
+        [
+          "_k2n1y4vw3qtb4skdx9e7dxt97qrmmq9"
+        ],
+        [
+          "v=spf1 -all"
+        ]
+      ],
+      "NS": [
+        "elliott.ns.cloudflare.com",
+        "hera.ns.cloudflare.com"
+      ]
+    },
+    "vulnerabilities": [
+      {
+        "severity": "HIGH",
+        "title": "Missing HTTPS",
+        "description": "Target does not enforce SSL/TLS encryption."
+      },
+      {
+        "severity": "MEDIUM",
+        "title": "CSP Missing",
+        "description": "Content Security Policy not found."
+      },
+      {
+        "severity": "MEDIUM",
+        "title": "Open Port Detected: 80 (HTTP)",
+        "description": "Service HTTP is exposed on port 80."
+      },
+      {
+        "severity": "MEDIUM",
+        "title": "Open Port Detected: 443 (HTTPS)",
+        "description": "Service HTTPS is exposed on port 443."
+      },
+      {
+        "severity": "MEDIUM",
+        "title": "Open Port Detected: 8080 (HTTP-Alt)",
+        "description": "Service HTTP-Alt is exposed on port 8080."
+      }
+    ],
+    "technologies": [
+      {
+        "name": "Cloudflare",
+        "version": null,
+        "raw": "cloudflare",
+        "type": "Server"
+      }
+    ]
+  },
+  "_id": "69a918561d60282d11692693",
+  "target": "example.com",
+  "scanType": "OSINT",
+  "riskScore": 10,
+  "status": "Completed",
+  "progress": 100,
+  "currentStage": "Mission Successful",
+  "timeline": [
+    {
+      "time": "11:14:53",
+      "message": "Scan started",
+      "_id": "69a918561d60282d11692694"
+    },
+    {
+      "time": "11:14:54",
+      "message": "Domain resolved",
+      "_id": "69a918561d60282d11692696"
+    },
+    {
+      "time": "11:15:15",
+      "message": "Subdomain discovered",
+      "_id": "69a9186b1d60282d1169269a"
+    },
+    {
+      "time": "11:15:19",
+      "message": "Port detected",
+      "_id": "69a9186f1d60282d116926a0"
+    },
+    {
+      "time": "11:15:19",
+      "message": "Risk score calculated",
+      "_id": "69a9186f1d60282d116926a8"
+    }
+  ],
+  "alerts": [
+    {
+      "type": "Security Alert",
+      "severity": "High",
+      "message": "Dangerous port detected",
+      "port": 8080,
+      "target": "example.com",
+      "timestamp": "11:15:19",
+      "_id": "69a9186f1d60282d116926a3"
+    },
+    {
+      "type": "Security Alert",
+      "severity": "High",
+      "message": "Technology vulnerability detected: Missing HTTPS",
+      "port": null,
+      "target": "example.com",
+      "timestamp": "11:15:19",
+      "_id": "69a9186f1d60282d116926a6"
+    },
+    {
+      "type": "Security Alert",
+      "severity": "High",
+      "message": "Suspicious IP reputation based on threat intelligence match",
+      "port": null,
+      "target": "example.com",
+      "timestamp": "11:15:19",
+      "_id": "69a9186f1d60282d116926a7"
+    }
+  ],
+  "user": null,
+  "createdAt": "2026-03-05T05:44:54.034Z",
+  "updatedAt": "2026-03-05T05:45:19.226Z",
+  "__v": 4
+}
